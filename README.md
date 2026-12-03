@@ -11,6 +11,7 @@ Chungnam National University, Daejeon, Republic of Korea
 <a href="https://scholar.google.com/citations?hl=en&user=AuVVlNIAAAAJ"><img alt="Zakir Ullah on Google Scholar" src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white"></a>
 <a href="https://orcid.org/0000-0001-8647-1986"><img alt="Zakir Ullah ORCID iD 0000-0001-8647-1986" src="https://img.shields.io/badge/ORCID-0000--0001--8647--1986-A6CE39?style=flat-square&logo=orcid&logoColor=white"></a>
 <a href="https://www.scopus.com/authid/detail.uri?authorId=56254292100"><img alt="Zakir Ullah Scopus author profile" src="https://img.shields.io/badge/Scopus-56254292100-E9711C?style=flat-square&logo=elsevier&logoColor=white"></a>
+<a href="#services-for-industry--collaboration"><img alt="Available for industry consulting and collaboration" src="https://img.shields.io/badge/Open%20to-industry%20projects-2E7D32?style=flat-square"></a>
 <a href="mailto:zakir@cnu.ac.kr"><img alt="Email Zakir Ullah at Chungnam National University" src="https://img.shields.io/badge/Email-zakir%40cnu.ac.kr-555555?style=flat-square&logo=maildotru&logoColor=white"></a>
 
 </div>
@@ -78,16 +79,24 @@ characterization to design materials for **CO₂ conversion**, **CO₂ reduction
 
 <sub>† equal contribution · \* corresponding author · Complete publication list on <a href="https://scholar.google.com/citations?hl=en&user=AuVVlNIAAAAJ">Zakir Ullah's Google Scholar profile</a>.</sub>
 
-## Collaboration & consulting
+## Services for industry & collaboration
 
-I work with **industry partners, start-ups and research groups** on computational
-materials and catalysis projects, from short feasibility studies to long-term
-collaborations.
+I help **companies, start-ups and research groups** use computational chemistry to make
+faster, better-informed materials and catalyst decisions, from short feasibility studies
+to sponsored long-term projects.
 
-- **DFT and TD-DFT modelling** of catalysts, porous materials (MOFs, COFs, cages), 2D materials and MXenes: reaction mechanisms, active sites, adsorption and excited states
-- **Computational screening** of catalyst and materials candidates, including machine-learned potential prescreening followed by DFT validation
-- **Custom workflows and scientific software** in Python for structure generation, high-throughput calculations and data analysis
-- **Training and workshops** on DFT, TD-DFT and computational catalysis for R&amp;D teams and students
+| Service | What you get |
+|---|---|
+| **Catalyst & materials screening** | DFT and ML-potential screening of single-atom catalysts, MOFs, COFs, MXenes and 2D materials; ranked candidates with activity and stability descriptors |
+| **Reaction modelling** | Mechanisms, free-energy diagrams and limiting potentials for CO₂ reduction (CO2RR), nitrate-to-ammonia (NO3RR), hydrogen evolution (HER) and CO₂ cycloaddition |
+| **Excited states & optoelectronics** | TD-DFT for dyes, photocatalysts, sensors and organic photovoltaic materials |
+| **Custom workflows & software** | Python tools for structure generation, high-throughput DFT (VASP, Quantum ESPRESSO, CP2K, Gaussian) and data analysis |
+| **Consulting & training** | Expert review of computational results, and DFT/TD-DFT workshops for R&amp;D teams |
+
+**Why work with me:** first- and corresponding-author research in *J. Am. Chem. Soc.*,
+*Chem. Rev.*, *Adv. Funct. Mater.* and *Adv. Energy Mater.*; competitively funded
+Principal Investigator; research experience across Korea (KAIST, Incheon, Chungnam) and
+Spain (ICMAB-CSIC); and close integration of computation with experimental partners.
 
 Prospective students and postdoctoral researchers are also welcome to get in touch.
 
