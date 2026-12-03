@@ -51,13 +51,25 @@ characterization to design materials for **CO₂ conversion**, **CO₂ reduction
 
 **Methods:** DFT · TD-DFT · reaction mechanisms and transition states · NCI, Hirshfeld and wavefunction analysis · Gaussian · Q-Chem · ADF · Jaguar · QuantumATK · Materials Studio · Schrödinger · Multiwfn · Python (ASE, NumPy) · Linux/HPC
 
-## Featured project
+## Projects open for sponsorship
 
-> **FrameSite**: site-resolved, metal-loaded COF/MOF catalyst models.
-> From a framework structure to anchoring sites, metalated models, reaction intermediates and
-> spin states, ML-potential prescreening, VASP / Quantum ESPRESSO / CP2K inputs and
-> computational-hydrogen-electrode free-energy analysis.
-> *In development; public release planned.*
+A connected open-source software programme for computational catalysis in framework
+materials. Each tool is released under an open licence with documentation, tutorials and
+a peer-reviewed paper. Sponsorship funds development time, HPC compute and validation
+against experiment, and sponsors can steer priorities towards their own systems.
+
+| Project | What it will do | Status | What sponsorship accelerates |
+|---|---|---|---|
+| **FrameSite** | Builds metal-site catalyst models, intermediates, spin states and DFT inputs from any COF or MOF, with free-energy analysis | In development (v0.1) | Validation on real COF/MOF databases, DFT benchmarks, public release and documentation |
+| **Shared core library** | Common structure I/O, site detection, DFT input/output and documentation layer for all tools | Planned | Faster development and long-term maintenance across every tool |
+| **Framework–MXene interfaces** | Builds DFT-ready COF and 2D-MOF heterostructures on MXene supports | Planned | Cluster time for interface DFT; support-effect studies for HER and CO₂RR |
+| **Excited states of framework fragments** | Automates TD-DFT on site-centred fragments of porphyrin COFs and related materials | Planned | TD-DFT benchmarks against measured UV-vis spectra for photocatalysis |
+| **Valence-bond analysis of metal sites** | Automates valence-bond analysis of metal–ligand and metal–adsorbate bonds | Planned | Method development and validation on 3d-metal catalytic sites |
+| **Defect and edge sites in COFs** | Generates chemically valid COF defects and screens them as catalytic sites | Planned | Defect screening with ML potentials and DFT; comparison with characterisation data |
+| **Open framework-catalysis dataset** | An open DFT dataset of metal sites in COFs and MOFs, with an ML-potential benchmark | Planned | Large-scale HPC compute (≈ 1–2 M core-hours) and open data release |
+
+Interested in sponsoring a project or adapting one to your materials?
+**Email [zakir@cnu.ac.kr](mailto:zakir@cnu.ac.kr).**
 
 ## Services for industry & collaboration
 
