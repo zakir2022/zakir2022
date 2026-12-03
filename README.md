@@ -59,26 +59,6 @@ characterization to design materials for **CO₂ conversion**, **CO₂ reduction
 > computational-hydrogen-electrode free-energy analysis.
 > *In development; public release planned.*
 
-## Selected publications
-
-**2026**
-1. M. Garai†, J. Balamurugan†, **Z. Ullah**†, *et al.* Robust Ti–N interface in MXene–C₂N heterostructures for ultra-durable acidic hydrogen evolution. *Adv. Funct. Mater.* **36**, e30090. [doi:10.1002/adfm.202530090](https://doi.org/10.1002/adfm.202530090)
-2. M. Noman, *et al.*, **Z. Ullah**\*, J. Bae\*. Fe/Fe₃C embedded pyrazine-based porous organic network for superior tribo-charge and electrochemical double-layer capacitance. *Adv. Funct. Mater.* **36**, e13190. [doi:10.1002/adfm.202513190](https://doi.org/10.1002/adfm.202513190)
-
-**2025**
-
-3. P. Muthukumar†, **Z. Ullah**†, *et al.* Unlocking a water coordination environment in Co-based metal–organic frameworks for advanced nitrate-to-ammonia electroreduction. *J. Am. Chem. Soc.* **147**, 29949–29960. [doi:10.1021/jacs.5c07066](https://doi.org/10.1021/jacs.5c07066)
-4. N. Akhtar, *et al.*, **Z. Ullah**\*, H. Y. Kim\*. CO₂ reduction reimagined: from light-driven to electrocatalytic pathways with computational insight towards enhanced product selectivity. *Carbon Capture Sci. Technol.* 100536. [doi:10.1016/j.ccst.2025.100536](https://doi.org/10.1016/j.ccst.2025.100536)
-5. H. Ullah, **Z. Ullah**\*, *et al.* Solvent-free ambient-pressure CO₂ cycloaddition catalyzed by cobalt-impregnated 2D nanofibrous COFs. *ChemSusChem* **18**, e202401046. [doi:10.1002/cssc.202401046](https://doi.org/10.1002/cssc.202401046)
-6. **Z. Ullah**, S. Subramanian, *et al.* Highly selective and scalable molecular fluoride sensor for naked-eye detection. *ACS Appl. Mater. Interfaces* **17**, 17767–17774. [doi:10.1021/acsami.4c01187](https://doi.org/10.1021/acsami.4c01187)
-
-**2023–2024**
-
-7. M. Haris†, **Z. Ullah**†, *et al.* Amplifying high-performance organic solar cells through differencing interactions of solid additive with donor/acceptor materials. *Adv. Energy Mater.* **14**, 2401597 (2024). [doi:10.1002/aenm.202401597](https://doi.org/10.1002/aenm.202401597)
-8. X. Yang†, **Z. Ullah**†, J. F. Stoddart, C. T. Yavuz. Porous organic cages. *Chem. Rev.* **123**, 4602–4634 (2023). [doi:10.1021/acs.chemrev.2c00667](https://doi.org/10.1021/acs.chemrev.2c00667)
-
-<sub>† equal contribution · \* corresponding author · Complete publication list on <a href="https://scholar.google.com/citations?hl=en&user=AuVVlNIAAAAJ">Zakir Ullah's Google Scholar profile</a>.</sub>
-
 ## Services for industry & collaboration
 
 I help **companies, start-ups and research groups** use computational chemistry to make
@@ -101,5 +81,25 @@ Spain (ICMAB-CSIC); and close integration of computation with experimental partn
 Prospective students and postdoctoral researchers are also welcome to get in touch.
 
 **To discuss a project, email [zakir@cnu.ac.kr](mailto:zakir@cnu.ac.kr)** with a short description of your goals and timeline. PayPal available on request.
+
+## Selected publications
+
+**2026**
+1. M. Garai†, J. Balamurugan†, **Z. Ullah**†, *et al.* Robust Ti–N interface in MXene–C₂N heterostructures for ultra-durable acidic hydrogen evolution. *Adv. Funct. Mater.* **36**, e30090. [doi:10.1002/adfm.202530090](https://doi.org/10.1002/adfm.202530090)
+2. M. Noman, *et al.*, **Z. Ullah**\*, J. Bae\*. Fe/Fe₃C embedded pyrazine-based porous organic network for superior tribo-charge and electrochemical double-layer capacitance. *Adv. Funct. Mater.* **36**, e13190. [doi:10.1002/adfm.202513190](https://doi.org/10.1002/adfm.202513190)
+
+**2025**
+
+3. P. Muthukumar†, **Z. Ullah**†, *et al.* Unlocking a water coordination environment in Co-based metal–organic frameworks for advanced nitrate-to-ammonia electroreduction. *J. Am. Chem. Soc.* **147**, 29949–29960. [doi:10.1021/jacs.5c07066](https://doi.org/10.1021/jacs.5c07066)
+4. N. Akhtar, *et al.*, **Z. Ullah**\*, H. Y. Kim\*. CO₂ reduction reimagined: from light-driven to electrocatalytic pathways with computational insight towards enhanced product selectivity. *Carbon Capture Sci. Technol.* 100536. [doi:10.1016/j.ccst.2025.100536](https://doi.org/10.1016/j.ccst.2025.100536)
+5. H. Ullah, **Z. Ullah**\*, *et al.* Solvent-free ambient-pressure CO₂ cycloaddition catalyzed by cobalt-impregnated 2D nanofibrous COFs. *ChemSusChem* **18**, e202401046. [doi:10.1002/cssc.202401046](https://doi.org/10.1002/cssc.202401046)
+6. **Z. Ullah**, S. Subramanian, *et al.* Highly selective and scalable molecular fluoride sensor for naked-eye detection. *ACS Appl. Mater. Interfaces* **17**, 17767–17774. [doi:10.1021/acsami.4c01187](https://doi.org/10.1021/acsami.4c01187)
+
+**2023–2024**
+
+7. M. Haris†, **Z. Ullah**†, *et al.* Amplifying high-performance organic solar cells through differencing interactions of solid additive with donor/acceptor materials. *Adv. Energy Mater.* **14**, 2401597 (2024). [doi:10.1002/aenm.202401597](https://doi.org/10.1002/aenm.202401597)
+8. X. Yang†, **Z. Ullah**†, J. F. Stoddart, C. T. Yavuz. Porous organic cages. *Chem. Rev.* **123**, 4602–4634 (2023). [doi:10.1021/acs.chemrev.2c00667](https://doi.org/10.1021/acs.chemrev.2c00667)
+
+<sub>† equal contribution · \* corresponding author · Complete publication list on <a href="https://scholar.google.com/citations?hl=en&user=AuVVlNIAAAAJ">Zakir Ullah's Google Scholar profile</a>.</sub>
 
 <sub>Chungnam National University · Department of Materials Science &amp; Engineering · Daejeon, Republic of Korea</sub>
