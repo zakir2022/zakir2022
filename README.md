@@ -78,10 +78,19 @@ characterization to design materials for **CO₂ conversion**, **CO₂ reduction
 
 <sub>† equal contribution · \* corresponding author · Complete publication list on <a href="https://scholar.google.com/citations?hl=en&user=AuVVlNIAAAAJ">Zakir Ullah's Google Scholar profile</a>.</sub>
 
-## Collaboration
+## Collaboration & consulting
 
-I welcome collaborations on the computational design of porous, 2D and photoresponsive
-materials for CO₂ utilization and energy conversion, and inquiries from prospective
-students and postdoctoral researchers.
+I work with **industry partners, start-ups and research groups** on computational
+materials and catalysis projects, from short feasibility studies to long-term
+collaborations.
 
-**Contact:** [zakir@cnu.ac.kr](mailto:zakir@cnu.ac.kr) · Chungnam National University, Daejeon, Republic of Korea
+- **DFT and TD-DFT modelling** of catalysts, porous materials (MOFs, COFs, cages), 2D materials and MXenes: reaction mechanisms, active sites, adsorption and excited states
+- **Computational screening** of catalyst and materials candidates, including machine-learned potential prescreening followed by DFT validation
+- **Custom workflows and scientific software** in Python for structure generation, high-throughput calculations and data analysis
+- **Training and workshops** on DFT, TD-DFT and computational catalysis for R&amp;D teams and students
+
+Prospective students and postdoctoral researchers are also welcome to get in touch.
+
+**To discuss a project, email [zakir@cnu.ac.kr](mailto:zakir@cnu.ac.kr)** with a short description of your goals and timeline.
+
+<sub>Chungnam National University · Department of Materials Science &amp; Engineering · Daejeon, Republic of Korea</sub>
