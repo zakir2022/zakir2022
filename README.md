@@ -73,7 +73,7 @@ Interested in sponsoring a project or adapting one to your materials?
 
 ## Services for industry & collaboration
 
-I help **companies, start-ups and research groups** use computational chemistry to make
+I help **companies (energy, chemicals, materials and pharmaceutical), start-ups and research groups** use computational chemistry to make
 faster, better-informed materials and catalyst decisions, from short feasibility studies
 to sponsored long-term projects.
 
@@ -82,6 +82,7 @@ to sponsored long-term projects.
 | **Catalyst & materials screening** | DFT and ML-potential screening of single-atom catalysts, MOFs, COFs, MXenes and 2D materials; ranked candidates with activity and stability descriptors |
 | **Reaction modelling** | Mechanisms, free-energy diagrams and limiting potentials for CO₂ reduction (CO2RR), nitrate-to-ammonia (NO3RR), hydrogen evolution (HER) and CO₂ cycloaddition |
 | **Excited states & optoelectronics** | TD-DFT for dyes, photocatalysts, sensors and organic photovoltaic materials |
+| **Pharmaceutical & fine chemicals** | DFT modelling of reaction mechanisms and catalysts for API synthesis; conformer, tautomer, pKa and redox estimates; UV-vis, IR and NMR spectra prediction; host–guest modelling of MOF/COF drug-delivery carriers |
 | **Custom workflows & software** | Python tools for structure generation, high-throughput DFT (VASP, Quantum ESPRESSO, CP2K, Gaussian) and data analysis |
 | **Consulting & training** | Expert review of computational results, and DFT/TD-DFT workshops for R&amp;D teams |
 
