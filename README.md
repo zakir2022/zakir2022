@@ -91,6 +91,6 @@ collaborations.
 
 Prospective students and postdoctoral researchers are also welcome to get in touch.
 
-**To discuss a project, email [zakir@cnu.ac.kr](mailto:zakir@cnu.ac.kr)** with a short description of your goals and timeline.
+**To discuss a project, email [zakir@cnu.ac.kr](mailto:zakir@cnu.ac.kr)** with a short description of your goals and timeline. PayPal available on request.
 
 <sub>Chungnam National University · Department of Materials Science &amp; Engineering · Daejeon, Republic of Korea</sub>
