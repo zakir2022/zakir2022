@@ -12,7 +12,7 @@ Chungnam National University, Daejeon, Republic of Korea
 <a href="https://orcid.org/0000-0001-8647-1986"><img alt="Zakir Ullah ORCID iD 0000-0001-8647-1986" src="https://img.shields.io/badge/ORCID-0000--0001--8647--1986-A6CE39?style=flat-square&logo=orcid&logoColor=white"></a>
 <a href="https://www.scopus.com/authid/detail.uri?authorId=56254292100"><img alt="Zakir Ullah Scopus author profile" src="https://img.shields.io/badge/Scopus-56254292100-E9711C?style=flat-square&logo=elsevier&logoColor=white"></a>
 <a href="#services-for-industry--collaboration"><img alt="Available for industry consulting and collaboration" src="https://img.shields.io/badge/Open%20to-industry%20projects-2E7D32?style=flat-square"></a>
-<a href="mailto:zakir@cnu.ac.kr"><img alt="Email Zakir Ullah at Chungnam National University" src="https://img.shields.io/badge/Email-zakir%40cnu.ac.kr-555555?style=flat-square&logo=maildotru&logoColor=white"></a>
+<a href="mailto:azazay1@gmail.com"><img alt="Email Zakir Ullah" src="https://img.shields.io/badge/Email-azazay1%40gmail.com-555555?style=flat-square&logo=maildotru&logoColor=white"></a>
 
 </div>
 
@@ -69,7 +69,7 @@ against experiment, and sponsors can steer priorities towards their own systems.
 | **Open framework-catalysis dataset** | An open DFT dataset of metal sites in COFs and MOFs, with an ML-potential benchmark | Planned | Large-scale HPC compute (≈ 1–2 M core-hours) and open data release |
 
 Interested in sponsoring a project or adapting one to your materials?
-**Email [zakir@cnu.ac.kr](mailto:zakir@cnu.ac.kr).**
+**Email [azazay1@gmail.com](mailto:azazay1@gmail.com).**
 
 ## Services for industry & collaboration
 
@@ -93,7 +93,7 @@ Spain (ICMAB-CSIC); and close integration of computation with experimental partn
 
 Prospective students and postdoctoral researchers are also welcome to get in touch.
 
-**To discuss a project, email [zakir@cnu.ac.kr](mailto:zakir@cnu.ac.kr)** with a short description of your goals and timeline. PayPal available on request.
+**To discuss a project, email [azazay1@gmail.com](mailto:azazay1@gmail.com)** with a short description of your goals and timeline. PayPal available on request.
 
 ## Selected publications
 
